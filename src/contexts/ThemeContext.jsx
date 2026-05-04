@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 
 const ThemeContext = createContext(null)
 
-const STORAGE_KEY = 'ewya-theme'
+const STORAGE_KEY = 'ewya-care-theme-v1'
 
 export function ThemeProvider({ children }) {
   const [theme, setThemeState] = useState(() => {
